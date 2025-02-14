@@ -1,6 +1,6 @@
 ## In Unity:
 1. Tag the gameObject as "Grabbable".
-2. Assign layer #8 to this gameObject.
+2. Assign layer #9 (GrabbableLayer) to this gameObject.
 3. Make sure the object has a Box Collider component. You can edit the bounds of the collider (i.e., make the bounds larger) to make it easier for the player to grab the object.
 4. The object should also have a Mesh Collider with the Convex property checked.
 5. The object should also have a Rigidbody (for physics).
