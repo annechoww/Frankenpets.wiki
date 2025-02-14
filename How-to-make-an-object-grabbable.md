@@ -1,8 +1,9 @@
 ## In Unity:
 1. Tag the gameObject as "Grabbable".
-2. Make sure the object has a Box Collider component. You can edit the bounds of the collider (i.e., make the bounds larger) to make it easier for the player to grab the object.
-3. The object should also have a Mesh Collider with the Convex property checked.
-4. The object should also have a Rigidbody (for physics).
+2. Assign layer #8 to this gameObject.
+3. Make sure the object has a Box Collider component. You can edit the bounds of the collider (i.e., make the bounds larger) to make it easier for the player to grab the object.
+4. The object should also have a Mesh Collider with the Convex property checked.
+5. The object should also have a Rigidbody (for physics).
 
 <img width="329" alt="image" src="https://github.com/user-attachments/assets/429ff8bb-4518-4ff4-9525-b9f7b926c03b" />
 
